@@ -64,7 +64,7 @@ Toda exclusão ou transferência pede confirmação explícita e fica registrada
 
 ## Como rodar localmente
 
-**Pré-requisitos:** Node.js 20+, Docker (para o PostgreSQL da API) e `make`. Os três repositórios devem estar lado a lado.
+**Pré-requisitos:** Node.js 20+, PostgreSQL 16 (para a API) e `make`. Os três repositórios devem estar lado a lado.
 
 ```bash
 # 1) API (primeira vez)

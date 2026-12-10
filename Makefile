@@ -117,4 +117,3 @@ generate-api-types: check-api
 
 stop:
 	@echo ">> Processos locais (Vite/API): use Ctrl+C no terminal do make start."
-	@echo ">> Para parar Postgres do STF: cd $(STF_DIR) && make stop"
