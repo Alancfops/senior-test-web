@@ -70,7 +70,7 @@ Toda exclusão ou transferência pede confirmação explícita e fica registrada
 # 1) API (primeira vez)
 cd ../stf-api
 make setup && make migrate
-npm run admin:set -- --email professora@exemplo.com --name "Profa. Fulana"   # cria a conta ADMIN
+npm run admin:set -- --email professora@exemplo.com --name "Maria Fulana"   # cria a conta ADMIN
 
 # 2) Gerenciador
 cd ../stf-gerenciador-web
