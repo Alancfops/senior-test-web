@@ -60,7 +60,7 @@ Split por vírgula. Dev Vite usa porta **5173** por padrão.
 | Admin web | `admin.stf.exemplo.com` |
 | Mobile | App stores / Expo Go (dev) |
 
-Domínio próprio continua **fora de escopo TCC** conforme [project-decisions.md](../../../senior-test-funcional/docs/engineering/project-decisions.md) — usar URLs dos PaaS até decisão contrária.
+Domínio próprio continua **fora de escopo** conforme [project-decisions.md](../../../senior-test-funcional/docs/engineering/project-decisions.md) — usar URLs dos PaaS até decisão contrária.
 
 ---
 
